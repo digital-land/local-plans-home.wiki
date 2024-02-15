@@ -90,7 +90,7 @@ cat /home/${USER}/.ssh/id_ed25519.pub
 
 Copy the output of the second command and add the new SSH key: https://github.com/settings/keys
 
-From the `govuk` folder (`cd govuk`), clone the repo:
+From the `govuk` folder (`cd govuk`), clone the repo (when you clone, it'll ask you whether you want to continue, either type "yes" or paste the fingerprint to continue):
 
 ```
 git clone git@github.com:alphagov/govuk-docker.git
