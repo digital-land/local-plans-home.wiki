@@ -106,7 +106,7 @@ vim bin/setup
 sudo -E brew services restart dnsmasq
 ```
 
-Finally, add the Homebrew bin (`/home/linuxbrew/.linuxbrew/bin`) to the `secure_path` in `/etc/sudoers` (must be edited in `visudo`):
+Finally, add the Homebrew bin (`/home/linuxbrew/.linuxbrew/bin`, make sure to include the `:` separator) to the `secure_path` in `/etc/sudoers` (must be edited in `visudo`):
 
 ```
 sudo visudo /etc/sudoers
