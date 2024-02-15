@@ -195,7 +195,7 @@ brew install rbenv-bundler
 bundle install
 ```
 
-You should now be able to run the script.
+You should now be able to run the script (although this won't work correctly until the setup script has been run for the first time).
 
 ## Build and run
 
