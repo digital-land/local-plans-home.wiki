@@ -16,7 +16,7 @@ wsl --install -d Ubuntu
 
 If this is the first time you've used WSL, you may be prompted to restart (do this). Open Ubuntu, either from the start menu or via the Windows Terminal profile that's automatically created and you'll be prompted to setup a user name and password.
 
-### Optionally disable Ubuntu sounds
+### Disable Ubuntu notification sounds (optional)
 
 You can disable the bell notification sounds in Ubuntu by adding a line to `/etc/inputrc`:
 
