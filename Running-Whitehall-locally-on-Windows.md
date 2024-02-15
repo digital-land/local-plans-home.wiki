@@ -175,7 +175,7 @@ Setup the Ruby env, this script will tell you how do it:
 rbenv init
 ```
 
-It will like you tell you to add the following to your `.bashrc`, ensuring it is **after** the `eval` step added by the Homebrew setup:
+It will likely you tell you to add the following to your `.bashrc`, ensuring it is **after** the `eval` step added by the Homebrew setup (also run this or `source` the `.bashrc` to make sure the current setup is working):
 
 ```
 eval "$(rbenv init - bash)"
