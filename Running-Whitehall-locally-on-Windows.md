@@ -22,8 +22,9 @@ You can disable the bell notification sounds in Ubuntu by adding a line to `/etc
 
 ```
 sudo vim /etc/inputrc
-
-# New line
+```
+```
+# Add to file
 set bell-style none
 ```
 
@@ -31,8 +32,27 @@ You can also disable in `vim`:
 
 ```
 vim ~/.vimrc
-
-# Add
+```
+```
+# Add to file
 set visualbell
 set t_vb=
+```
+
+## Install Homebrew
+
+Download Homebrew (and update the `apt-get` sources):
+
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+sudo apt-get update
+```
+
+Do the suggested follow-up steps (including the recommended step to install GCC):
+
+```
+(echo; echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"') >> /home/rgraham/.bashrc
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+sudo apt-get install build-essential
+brew install gcc
 ```
