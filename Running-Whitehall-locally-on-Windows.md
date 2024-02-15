@@ -156,7 +156,7 @@ Restart WSL and start the Docker daemon (if you aren't on WSL2, this step will f
 sudo systemctl start docker
 ```
 
-## **Optional** - Get the `doctor` script working
+## Get the `doctor` script working (optional)
 
 This step is optional but can be useful for diagnosing setup issues, there are two things to note:
 
