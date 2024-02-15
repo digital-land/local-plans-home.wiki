@@ -156,7 +156,7 @@ Restart WSL and start the Docker daemon (if you aren't on WSL2, this step will f
 sudo systemctl start docker
 ```
 
-## Optional - Get the `doctor` script working
+## **Optional** - Get the `doctor` script working
 
 This step is optional but can be useful for diagnosing setup issues, there are two things to note:
 
@@ -196,3 +196,47 @@ bundle install
 ```
 
 You should now be able to run the script.
+
+## Build and run
+
+Run the `setup` script:
+
+```
+bin/setup
+```
+
+If you set it up, you can check everything is working correctly with the `doctor` script (it may be worth restarting WSL if `dnsmasq` isn't running but it could also be the caveat noted in the previous section):
+
+```
+bin/doctor
+```
+
+Make the app (I've found the first attempt at this fails but the second succeeds with no further changes):
+
+```
+make whitehall
+```
+
+Next you'll need your IP to be able to access the app from the browser. Run this from a terminal in your Windows host machine, not inside Ubuntu/WSL (this command will print 3 IPs and we want the first):
+
+```
+wsl hostname -I
+```
+
+Open this `C:\Windows\System32\drivers\etc\hosts` and add the new host (replacing the example IP with the one from the previous step):
+
+```
+123.45.67.89 whitehall-frontend.dev.gov.uk
+```
+
+Run the app:
+
+```
+govuk-docker up whitehall-app
+```
+
+Once it's running you should see that the app is listening on `http://0.0.0.0:3000`:
+
+![image](https://github.com/digital-land/local-plans-home/assets/29425751/a092b6e2-f46e-4eb3-b820-8a0e7154eb6e)
+
+You should now be able to access the app at: http://whitehall-frontend.dev.gov.uk/
