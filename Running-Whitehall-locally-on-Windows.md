@@ -56,3 +56,62 @@ eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 sudo apt-get install build-essential
 brew install gcc
 ```
+
+## Setup the [`govuk-docker` repo](https://github.com/alphagov/govuk-docker)
+
+Create a `govuk` folder in your home directory:
+
+```
+mkdir govuk
+```
+
+Add a new line to your `.bashrc`:
+
+```
+vim ~/.bashrc
+```
+```
+# Add to file
+export PATH=$PATH:${HOME}/govuk/govuk-docker/exe
+```
+
+And make sure the terminal is using the new `.bashrc`:
+
+```
+source ~/.bashrc
+```
+
+You'll need to setup an SSH key for your GitHub account and Ubuntu instance. Create the SSH key ([see here for more details](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/checking-for-existing-ssh-keys)):
+
+```
+ssh-keygen -t ed25519
+cat /home/${USER}/.ssh/id_ed25519.pub
+```
+
+Copy the output of the second command and add the new SSH key: https://github.com/settings/keys
+
+From the `govuk` folder (`cd govuk`), clone the repo:
+
+```
+git clone git@github.com:alphagov/govuk-docker.git
+```
+
+From the `govuk-docker` folder, open `bin/setup` and add the `-E` flag to the `sudo` command on the last line of the file:
+
+```
+vim bin/setup
+```
+```
+# Last line should look like this
+sudo -E brew services restart dnsmasq
+```
+
+Finally, add the Homebrew bin (`/home/linuxbrew/.linuxbrew/bin`) to the `secure_path` in `/etc/sudoers` (must be edited in `visudo`):
+
+```
+sudo visudo /etc/sudoers
+```
+```
+# Line should look like this
+Defaults        secure_path="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin:/home/linuxbrew/.linuxbrew/bin"
+```
