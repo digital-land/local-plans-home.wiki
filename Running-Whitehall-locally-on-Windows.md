@@ -155,3 +155,44 @@ Restart WSL and start the Docker daemon (if you aren't on WSL2, this step will f
 ```
 sudo systemctl start docker
 ```
+
+## Optional - Get the `doctor` script working
+
+This step is optional but can be useful for diagnosing setup issues, there are two things to note:
+
+- I've always opted for getting this script working, so I'm not entirely sure of the impact of _not_ doing this setup
+- Sometimes the script says `dnsmasq` isn't running but the steps but the app can still be run and accessed (I'm unsure if this is an issue with the script)
+
+Install Ruby:
+
+```
+brew install rbenv ruby-build
+```
+
+Setup the Ruby env, this script will tell you how do it:
+
+```
+rbenv init
+```
+
+It will like you tell you to add the following to your `.bashrc` (also run this in your terminal or `source` the `.bashrc` to get it running in the current session):
+
+```
+eval "$(rbenv init - bash)"
+```
+
+Install the required packages:
+
+```
+sudo apt-get install zlib1g-dev checkinstall libssl-doc libssl-dev libz-dev
+```
+
+Install the Ruby dependencies (needs to be done from the `govuk-docker` folder):
+
+```
+rbenv install
+brew install rbenv-bundler
+bundle install
+```
+
+You should now be able to run the script.
