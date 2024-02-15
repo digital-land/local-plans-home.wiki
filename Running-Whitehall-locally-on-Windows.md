@@ -2,7 +2,7 @@ You can use whatever text editor you want but these instructions will use `vim`.
 
 ## Installing WSL Ubuntu
 
-Ensure you have WSL2 installed (if you do, `wsl --version` will show your WSL version, or you'll see it in your Control Panel programs list). If you don't:
+Ensure you have WSL2 installed (if you do, `wsl --version` will show your WSL version, or you'll see it in your Control Panel programs list). If you don't (if at any point you need to unistall the WSL distro, see [these instructions](https://gist.github.com/4wk-/889b26043f519259ab60386ca13ba91b) - you should only need to do the steps about unregistering and unistalling the app):
 
 ```
 wsl --update
