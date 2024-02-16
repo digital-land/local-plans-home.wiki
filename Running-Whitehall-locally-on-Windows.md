@@ -47,7 +47,7 @@ Download Homebrew:
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-Update the `apt-get` source and do the suggested follow-up steps (including the recommended step to install GCC):
+Update the `apt-get` sources and do the suggested follow-up steps (including the recommended step to install GCC):
 
 ```
 sudo apt-get update
