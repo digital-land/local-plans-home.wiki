@@ -216,8 +216,6 @@ Make the app (we've found the first attempt at this fails but succeeds on a subs
 make whitehall
 ```
 
-**Note:** We've seen a Docker credentials error on this step that was solved after uninstalled
-
 Next you'll need your IP to be able to access the app from the browser:
 
 ```
