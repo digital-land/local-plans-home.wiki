@@ -224,7 +224,7 @@ Next you'll need your IP to be able to access the app from the browser:
 hostname -I
 ```
 
-Open `C:\Windows\System32\drivers\etc\hosts` and add the new host (replacing the example IP with the one from the previous step):
+Open `C:\Windows\System32\drivers\etc\hosts` from your Windows and add the new host (replacing the example IP with the one from the previous step):
 
 ```
 123.45.67.89 whitehall-frontend.dev.gov.uk
