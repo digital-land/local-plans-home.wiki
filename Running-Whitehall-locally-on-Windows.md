@@ -218,10 +218,10 @@ make whitehall
 
 **Note:** We've seen a Docker credentials error on this step that was solved after uninstalled
 
-Next you'll need your IP to be able to access the app from the browser. Run this from a terminal in your Windows host machine, not inside Ubuntu/WSL (this command will print multiple IPs and we want the first):
+Next you'll need your IP to be able to access the app from the browser:
 
 ```
-wsl hostname -I
+hostname -I
 ```
 
 Open `C:\Windows\System32\drivers\etc\hosts` and add the new host (replacing the example IP with the one from the previous step):
