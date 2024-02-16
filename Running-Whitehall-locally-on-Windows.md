@@ -41,16 +41,16 @@ set t_vb=
 
 ## Install Homebrew
 
-Download Homebrew (and update the `apt-get` sources):
+Download Homebrew:
 
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+Update the `apt-get` source and do the suggested follow-up steps (including the recommended step to install GCC):
+
+```
 sudo apt-get update
-```
-
-Do the suggested follow-up steps (including the recommended step to install GCC):
-
-```
 (echo; echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"') >> /home/$USER/.bashrc
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 sudo apt-get install build-essential
