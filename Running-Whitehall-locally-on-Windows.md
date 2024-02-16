@@ -158,10 +158,9 @@ sudo systemctl start docker
 
 ## Get the `doctor` script working (optional)
 
-This step is optional but can be useful for diagnosing setup issues, there are two things to note:
+This step is optional but can be useful for diagnosing setup issues.
 
-- I've always opted for getting this script working, so I'm not entirely sure of the impact of _not_ doing this setup
-- Sometimes the script says `dnsmasq` isn't running but the steps but the app can still be run and accessed (I'm unsure if this is an issue with the script)
+**Note:** Sometimes the script says `dnsmasq` isn't running but the steps but the app can still be run and accessed (I'm unsure if this is an issue with the script)
 
 Install Ruby:
 
@@ -211,13 +210,15 @@ If you set it up, you can check everything is working correctly with the `doctor
 bin/doctor
 ```
 
-Make the app (I've found the first attempt at this fails but the second succeeds with no further changes):
+Make the app (we've found the first attempt at this fails but succeeds on a subsequent with no further changes, we've seen a Docker credentials error on this step that was solved after uninstalling Rancher and rebooting):
 
 ```
 make whitehall
 ```
 
-Next you'll need your IP to be able to access the app from the browser. Run this from a terminal in your Windows host machine, not inside Ubuntu/WSL (this command will print 3 IPs and we want the first):
+**Note:** We've seen a Docker credentials error on this step that was solved after uninstalled
+
+Next you'll need your IP to be able to access the app from the browser. Run this from a terminal in your Windows host machine, not inside Ubuntu/WSL (this command will print multiple IPs and we want the first):
 
 ```
 wsl hostname -I
