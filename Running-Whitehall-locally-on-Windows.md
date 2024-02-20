@@ -160,7 +160,9 @@ sudo systemctl start docker
 
 This step is optional but can be useful for diagnosing setup issues.
 
-**Note:** Sometimes the script says `dnsmasq` isn't running but the steps but the app can still be run and accessed (I'm unsure if this is an issue with the script)
+Things to note:
+- Sometimes the script says `dnsmasq` isn't running but the steps but the app can still be run and accessed (I'm unsure if this is an issue with the script)
+- If you have Ruby installed on your Windows machine, this can interfere with the installation in the WSL instance
 
 Install Ruby:
 
