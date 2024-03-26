@@ -6,7 +6,7 @@ We have found, and developers of Whitehall Publisher are also aware, that there 
 
 The GDS Prototype Kit is built with services in mind and is not directly linked to Whitehall page compliancy in an out of the box way.
 
-It is not possible to use the Whitehall Publisher suite. You cannot use the live environment as it would clog it up with too many drafts, which aren't coherently linkable and are only shareable as single pages with an expiry of 14 days. You cannot use the integration environment on it's own as it is redeployed nightly and loses anything drafted just on that environment. And finally, it is not possible to create a local sandbox environment because it requires to complex a set up involving back ups of existing databases and such. Note that we tried the latter and [documented it](https://github.com/digital-land/local-plans-home/wiki/Running-Whitehall-locally-on-Windows).
+It is not possible to use the Whitehall Publisher suite. You cannot use the live environment as it would clog it up with too many drafts, which aren't coherently linkable and are only shareable as single pages with an expiry of 14 days. You cannot use the integration environment on it's own as it is redeployed nightly and loses anything drafted just on that environment. And finally, it is not possible to create a local sandbox environment because it requires too complex a set up involving back ups of existing databases and such. Note that we tried the latter and [documented it](https://github.com/digital-land/local-plans-home/wiki/Running-Whitehall-locally-on-Windows).
 
 ## Possibility identified
 
