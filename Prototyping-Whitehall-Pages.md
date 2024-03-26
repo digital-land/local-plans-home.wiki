@@ -10,11 +10,12 @@ It is not possible to use the Whitehall Publisher suite. You cannot use the live
 
 ## Possibility identified
 
-We have identified, and received confirmation, that the best current way to create a prototype is to make static copies of pages, either via the integration environment (recommended) or by taking copies of live pages on GOV.UK and making static pages from those. Logins can be granted much more easily for the integration environment as it is separate from the live environment user management and the GDS Prototype can handle static pages.
+We have identified, and received confirmation, that the best current way to create a prototype is to make static copies of pages, either via the Whitehall integration environment (recommended) or by taking copies of live pages on GOV.UK and using them as templates to make static pages. Logins can be granted much more easily for the integration environment as it is separate from the live environment user management and the GDS Prototype can handle static pages.
 
 ## Workflow
 
 Therefore we have set up the following workflow: 
+
 ![image](https://github.com/digital-land/local-plans-home/assets/114409037/c05848d1-13c5-47a7-a73e-86ede51a4ec9)
 
 
